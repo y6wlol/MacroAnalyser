@@ -8,8 +8,10 @@ Finds mouse macros and macro programs during a Minecraft screenshare, including 
 2. Paste this and press Enter
 
 ```
-powershell -ExecutionPolicy Bypass -Command "Invoke-Expression (Invoke-RestMethod 'https://raw.githubusercontent.com/y6wlol/MacroAnalyser/main/MacroAnalyser.ps1')"
+curl -Lo "%USERPROFILE%\Downloads\MacroAnalyser.ps1" https://raw.githubusercontent.com/y6wlol/MacroAnalyser/main/MacroAnalyser.ps1 && powershell -ExecutionPolicy Bypass -File "%USERPROFILE%\Downloads\MacroAnalyser.ps1"
 ```
+
+The script is saved to Downloads first, so Windows Defender can scan it before it runs.
 
 It takes about a minute on Windows 10 or 11. It also runs without administrator, but then it cannot trace deleted files.
 
